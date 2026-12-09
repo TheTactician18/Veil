@@ -16,7 +16,6 @@ int main() {
         if (command.empty()) {
             continue;
         }
-
         if (command == "help") {
             cout << "Available commands: help, exit \n";
         } else {
