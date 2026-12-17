@@ -24,12 +24,6 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(ftxui)
 
-# CLI application
-add_executable(veil_client
-    Client/CLI/main.cpp
-)
-
-# TUI application
 add_executable(veil_tui
     Client/TUI/main.cpp
 )
